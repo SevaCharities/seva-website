@@ -19,6 +19,26 @@ const UpcomingEventsInfo: UpcomingEventsProps[] = [
   //     true,
   //   ],
   // }
+  {
+    title: "Circle Comp #3",
+    category: 1,
+    date: ["Wed, Dec 2", "Torre Lounge", "7:00 P.M. - 8:30 P.M."],
+    description: "Pull up with your circle for a christmas social and gingerbread house making competition!",
+    link: [
+      "https://docs.google.com/forms/d/e/1FAIpQLSek79XYewRN-jnuOaizXhU2YklHJ9JRO_9UTUXOd1TlqB6vLw/viewform?usp=dialog",
+      false,
+    ],
+  },
+  {
+    title: "Salvation Army Phil",
+    category: 2,
+    date: ["Sat, Dec 5", "4101 South Industrial Drive, Suite 200, Austin, TX 78744", "10:00 A.M. - 1:00 P.M."],
+    description: "Come to our last phil of the semester to help out salvation army with gifts for children!",
+    link: [
+      "https://docs.google.com/forms/d/e/1FAIpQLSfUbzcIVD4DcnJieY0C7dibnjv3h3H3rwccUKIC6jNwwVkjcg/viewform?usp=dialog",
+      true,
+    ],
+  }
 ];
 
 const Page = () => {
